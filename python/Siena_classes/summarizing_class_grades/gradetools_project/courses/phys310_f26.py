@@ -22,7 +22,7 @@ COURSE = dict(
         ),
         "midterms": dict(
             label="Midterm exams", weight=0.45,
-            include=["MIDTERM exam #0", "WITH EXTRA POINTS"],
+            include=["MIDTERM exam #0", "WITH EXTRA POINTS", "MIDTERM EXAM #2"],
             method="points",                               # Canvas-style: total points across exams
             canvas_group="Midterm exams",
         ),
